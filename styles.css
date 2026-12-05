@@ -296,3 +296,17 @@ nav a:focus-visible {
     text-decoration: underline;
 }
 
+.course-search label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#course-search {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    border: 2px solid forestgreen;
+    font-size: 16px;
+    box-sizing: border-box;
+}
