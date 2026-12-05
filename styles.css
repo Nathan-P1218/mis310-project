@@ -260,3 +260,16 @@ footer {
 #tip-button:hover {
     text-decoration: underline;
 }
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid forestgreen;
+    outline-offset: 3px;
+}
+
+nav a:focus-visible {
+    outline-color: white;
+}
