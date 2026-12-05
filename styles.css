@@ -277,3 +277,22 @@ nav a:focus-visible {
     outline-color: white;
 }
 
+.back-to-top {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.back-to-top a {
+    display: inline-block;
+    background-color: darkgreen;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-to-top a:hover {
+    background-color: forestgreen;
+    text-decoration: underline;
+}
+
