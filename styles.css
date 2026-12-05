@@ -184,6 +184,9 @@ p {
         align-items: center;
         gap: 10px;
     }
+        nav a {
+        padding: 10px 12px;
+    }
 }
 
 form p label {
@@ -273,3 +276,4 @@ textarea:focus-visible {
 nav a:focus-visible {
     outline-color: white;
 }
+
