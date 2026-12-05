@@ -296,17 +296,34 @@ nav a:focus-visible {
     text-decoration: underline;
 }
 
+.course-search {
+    background-color: darkgreen;
+    border: 4px solid white;
+    color: white;
+    padding: 20px;
+}
+
+.course-search h2 {
+    color: white;
+}
+
 .course-search label {
-    display: block;
-    margin-bottom: 10px;
+    display: inline-block;
+    margin-right: 10px;
     font-weight: bold;
+    vertical-align: middle;
 }
 
 #course-search {
+    display: inline-block;
     width: 100%;
     max-width: 400px;
     padding: 10px;
     border: 2px solid forestgreen;
+    background-color: white;
+    color: darkgreen;
+    font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
     box-sizing: border-box;
+    vertical-align: middle;
 }
