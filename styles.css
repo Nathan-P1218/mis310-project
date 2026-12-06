@@ -327,3 +327,7 @@ nav a:focus-visible {
     box-sizing: border-box;
     vertical-align: middle;
 }
+
+.featured-course a {
+    color: darkblue;
+}
